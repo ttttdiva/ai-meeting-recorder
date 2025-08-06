@@ -1,0 +1,11 @@
+/__pycache__/
+*.pyc
+/venv/
+/output/
+/models/
+/outputs/
+/temp/
+ffmpeg.exe
+.env
+*.mp3
+*.txt
