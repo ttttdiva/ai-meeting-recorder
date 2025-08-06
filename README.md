@@ -32,7 +32,7 @@
 ### 手動セットアップ
 ```bash
 git clone [repository-url]
-cd 28_MeetingMinutes
+cd ai-meeting-recorder
 python -m venv venv
 venv\Scripts\activate  # Windows
 # source venv/bin/activate  # Linux/Mac
